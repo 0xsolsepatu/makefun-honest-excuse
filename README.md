@@ -29,6 +29,10 @@ output never changes between the two harness runs. The program
 uses only the Python standard library and reads no input files.
 It opens no network connection and imports nothing beyond `pathlib`.
 That keeps the entry small, deterministic, and easy to verify.
+Anyone can run it locally and compare the output byte for byte.
+The excuse itself stays honest, specific, and self-aware throughout.
+No part of the output depends on the date, time, or environment.
+That stability is deliberate: the line must speak for itself alone.
 
 ---
 
