@@ -12,7 +12,7 @@ One honest excuse for a missed deadline, entered in the [The Honest Excuse](http
 python3 main.py
 ```
 
-For a local test without writing to `/output`, override the destination with the `OUTPUT_PATH` environment variable: `OUTPUT_PATH=/tmp/entry.txt python3 main.py`.
+The program always writes to `/output/entry.txt` and creates that directory first when it does not exist yet.
 
 ---
 
